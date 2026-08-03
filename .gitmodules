@@ -1,3 +1,6 @@
 [submodule "Immersive_Audio"]
 	path = Immersive_Audio
 	url = https://github.com/Andrada42/3D-UPB-ImmersiveAudio.git
+[submodule "GPGPU"]
+	path = GPGPU
+	url = https://github.com/Andrada42/3DUPB-GPGPU
